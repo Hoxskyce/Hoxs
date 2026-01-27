@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hox kece | Portfolio Futuristic</title>
+    <!-- Font & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loader"></div>
+        <div class="loading-text">
+            Loading Portfolio<span class="loading-dots"><span>.</span><span>.</span><span>.</span></span>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <!-- Snow Effect -->
+    <div class="snowflakes" aria-hidden="true"></div>
+    
+    <!-- Floating Particles -->
+    <div class="floating-particles"></div>
+
+    <!-- Main Container -->
+    <div class="container" id="home">
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-content">
+                <h1 class="glitch-text">Hox kece</h1>
+                <p class="tagline">Game Developer | Web Developer</p>
+                
+                <div class="hero-image">
+                    <img src="Screenshot_20241210-224746_TikTok.jpg" alt="Profile Hox">
+                </div>
+                
+                <!-- Enhanced Audio Player -->
+                <div class="audio-player-container">
+                    <div class="audio-player">
+                        <div class="audio-info">
+                            <i class="fas fa-music audio-icon"></i>
+                            <div class="audio-title">Don't You Remember</div>
+                            <div class="audio-visualizer" id="visualizer"></div>
+                        </div>
+                        
+                        <div class="audio-controls">
+                            <button id="playPauseBtn" class="play-pause-btn">
+                                <i class="fas fa-play" id="playIcon"></i>
+                            </button>
+                            
+                            <div class="volume-control">
+                                <i class="fas fa-volume-up" id="volumeIcon"></i>
+                                <input type="range" min="0" max="100" value="70" class="volume-slider" id="volumeSlider">
+                                <span id="volumeValue">70%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="audio-time">
+                            <span class="current-time" id="currentTime">0:00</span>
+                            <div class="progress-bar" id="progressBar">
+                                <div class="progress" id="progress"></div>
+                            </div>
+                            <span class="duration" id="duration">0:00</span>
+                        </div>
+                        
+                        <div class="song-info">
+                            <i class="fas fa-headphones"></i>
+                            <span>Putar lagu favorit untuk menemani menjelajah portfolio</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+          
+        <!-- Main Content -->
+        <main>
+            <!-- About Section -->
+            <section class="card" id="about">
+                <h2><i class="fas fa-user"></i> <span class="text-gradient">Biodata</span></h2>
+                <p><strong>Nama:</strong> Hox</p>
+                <p><strong>Usia:</strong> 16 Tahun</p>
+                <p><strong>Lokasi:</strong> Indonesia</p>
+                <p><strong>Deskripsi:</strong> Saya seorang developer yang bersemangat membangun proyek-proyek inovatif dan web yang bermanfaat. Saya memiliki pengalaman dalam mengembangkan berbagai game sederhana seperti tic tac, snack game dan game lainnya.</p>
+            </section>
+
+            <!-- Projects Section -->
+            <section class="card" id="projects">
+                <h2><i class="fas fa-code-branch"></i> <span class="text-gradient">My Project</span></h2>
+                <div class="project-list">
+                    <div class="project-item">
+                        <h3>Hox Game Studio</h3>
+                        <p>Tujuan saya adalah membuat project game yang menyenangkan seperti game bertema RPG atau game sederhana. Saya sedang belajar bahasa pemrograman seperti Python dan bahasa lain yang mendukung pembuatan game RPG.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>JavaScript</span>
+                            <span>Node.js</span>
+                            <span>Game Development</span>
+                        </div>
+                        <!-- TOMBOL BARU DITAMBAHKAN DI SINI -->
+                        <a href="games.html" class="game-project-btn">
+                            <i class="fas fa-gamepad"></i>
+                            Lihat Project Game Saya
+                        </a>
+                    </div>
+                    <div class="project-item">
+                        <h3>Hox AI Assistant</h3>
+                        <p>Hox AI adalah project AI untuk memudahkan pembuatan web/game dengan bantuan AI. Dirancang untuk membantu developer pemula dan profesional dalam workflow mereka dengan fitur cerdas dan intuitif.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>AI API</span>
+                            <span>CSS3</span>
+                            <span>Machine Learning</span>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <h3>Portfolio Interactive</h3>
+                        <p>Portfolio ini sendiri adalah salah satu project saya yang menerapkan teknologi web modern dengan efek visual yang menarik dan interaksi yang smooth.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>WebGL Effects</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section class="card" id="skills">
+                <h2><i class="fas fa-star"></i> <span class="text-gradient">My Skills</span></h2>
+                <div class="skills-container">
+                    <div class="skill-item">
+                        <span class="skill-name">HTML5</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="--target-width: 95%"></div>
+                        </div>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">CSS3 & SCSS</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="--target-width: 90%"></div>
+                        </div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">JavaScript</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="--target-width: 85%"></div>
+                        </div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Python</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="--target-width: 80%"></div>
+                        </div>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">AI Integration</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="--target-width: 75%"></div>
+                        </div>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">PHP & Databases</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="--target-width: 70%"></div>
+                        </div>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="card" id="contact">
+                <h2><i class="fas fa-address-book"></i> <span class="text-gradient">My Contact!</span></h2>
+                <div class="contact-container">
+                    <a href="https://github.com" target="_blank" class="contact-link">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.instagram.com/hoxs_kece?igsh=MmpwMmlna2N4Z2Y0" target="_blank" class="contact-link">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://wa.me/6288212289084" target="_blank" class="contact-link">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="mailto:hoxkece@gmail.com" class="contact-link">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>© <span id="currentYear"></span> - Dibuat oleh <span class="text-gradient">Hox</span> <i class="fas fa-heart" style="color:#e74c3c;"></i></p>
+            <p class="footer-sub">"always alone but never lonely"</p>
+        </footer>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Audio Element -->
+    <audio id="bgMusic" loop>
+        <source src="Don t You Remember.m4a" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

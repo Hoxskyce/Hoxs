@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hox Games - Koleksi Game Seru</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="games.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading" class="loading-screen">
+        <div class="loader">
+            <div class="loader-inner"></div>
+        </div>
+        <p class="loading-text">Loading Games<span class="loading-dots">.</span><span class="loading-dots">.</span><span class="loading-dots">.</span></p>
+    </div>
+
+    <!-- Background Effects -->
+    <div class="particles-container"></div>
+    
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Header -->
+        <header class="header animate__animated animate__fadeInDown">
+            <div class="header-top">
+                <div class="logo-container">
+                    <i class="fas fa-gamepad logo-icon"></i>
+                    <h1 class="logo">Hox <span class="logo-highlight">Games</span></h1>
+                </div>
+                <div class="header-actions">
+                    <button id="backBtn" class="btn btn-neon">
+                        <i class="fas fa-arrow-left"></i> 
+                        <span class="btn-text">Portfolio</span>
+                    </button>
+                    <button id="soundBtn" class="btn btn-icon btn-neon">
+                        <i class="fas fa-volume-up"></i>
+                    </button>
+                    <button id="themeToggle" class="btn btn-icon btn-neon">
+                        <i class="fas fa-palette"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="header-content">
+                <p class="tagline">Koleksi game seru untuk mengisi waktu luang!</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <i class="fas fa-gamepad"></i>
+                        <span>4 Games</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-trophy"></i>
+                        <span>High Score</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Unlimited Play</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-star"></i>
+                        <span>Free</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Games Grid -->
+        <main class="games-grid animate__animated animate__fadeInUp">
+            <!-- Tic Tac Toe -->
+            <div class="game-card" data-game="tictac">
+                <div class="game-card-header">
+                    <div class="game-icon pulse">
+                        <i class="fas fa-times"></i>
+                    </div>
+                    <div class="game-badge">AI</div>
+                </div>
+                <div class="game-card-content">
+                    <h3>Tic Tac Toe</h3>
+                    <p>Game X vs O klasik dengan AI cerdas. Pilih level kesulitan!</p>
+                    <div class="game-difficulty">
+                        <span class="difficulty easy"><i class="fas fa-robot"></i> Easy</span>
+                        <span class="difficulty medium"><i class="fas fa-brain"></i> Medium</span>
+                        <span class="difficulty hard"><i class="fas fa-crown"></i> Hard</span>
+                    </div>
+                </div>
+                <div class="game-card-footer">
+                    <button class="btn btn-play" data-game="tictac">
+                        <i class="fas fa-play"></i>
+                        <span>Play Now</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                </div>
+                <div class="game-card-hover"></div>
+            </div>
+
+            <!-- Tebak Gambar -->
+            <div class="game-card" data-game="tebakgambar">
+                <div class="game-card-header">
+                    <div class="game-icon pulse">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <div class="game-badge">15 Levels</div>
+                </div>
+                <div class="game-card-content">
+                    <h3>Tebak Gambar</h3>
+                    <p>Tebak kata dari emoji yang diberikan. Gunakan hint jika bingung!</p>
+                    <div class="game-info">
+                        <span><i class="fas fa-lightbulb"></i> Hint System</span>
+                        <span><i class="fas fa-fire"></i> Streak Bonus</span>
+                    </div>
+                </div>
+                <div class="game-card-footer">
+                    <button class="btn btn-play" data-game="tebakgambar">
+                        <i class="fas fa-play"></i>
+                        <span>Play Now</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                </div>
+                <div class="game-card-hover"></div>
+            </div>
+
+            <!-- Air Force -->
+            <div class="game-card" data-game="airforce">
+                <div class="game-card-header">
+                    <div class="game-icon pulse">
+                        <i class="fas fa-fighter-jet"></i>
+                    </div>
+                    <div class="game-badge">Action</div>
+                </div>
+                <div class="game-card-content">
+                    <h3>Air Force</h3>
+                    <p>Tembak musuh sebanyak mungkin! Kontrol touch & keyboard.</p>
+                    <div class="game-info">
+                        <span><i class="fas fa-crosshairs"></i> High Score: <span id="airforce-highscore">0</span></span>
+                        <span><i class="fas fa-heartbeat"></i> Health System</span>
+                    </div>
+                </div>
+                <div class="game-card-footer">
+                    <button class="btn btn-play" data-game="airforce">
+                        <i class="fas fa-play"></i>
+                        <span>Play Now</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                </div>
+                <div class="game-card-hover"></div>
+            </div>
+
+            <!-- Math Challenge -->
+            <div class="game-card" data-game="math">
+                <div class="game-card-header">
+                    <div class="game-icon pulse">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <div class="game-badge">60s</div>
+                </div>
+                <div class="game-card-content">
+                    <h3>Math Challenge</h3>
+                    <p>Jawab soal matematika secepat mungkin! Waktu terbatas.</p>
+                    <div class="game-info">
+                        <span><i class="fas fa-bolt"></i> Combo System</span>
+                        <span><i class="fas fa-stopwatch"></i> Timed</span>
+                    </div>
+                </div>
+                <div class="game-card-footer">
+                    <button class="btn btn-play" data-game="math">
+                        <i class="fas fa-play"></i>
+                        <span>Play Now</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                </div>
+                <div class="game-card-hover"></div>
+            </div>
+        </main>
+
+        <!-- Game Containers -->
+        <!-- Tic Tac Toe Container -->
+        <div id="tictac-container" class="game-container">
+            <div class="game-header">
+                <div class="game-title">
+                    <i class="fas fa-times game-title-icon"></i>
+                    <h2>Tic Tac Toe</h2>
+                </div>
+                <button class="btn btn-back">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="game-content">
+                <div class="score-board neon-border">
+                    <div class="score-player">
+                        <div class="score-label">Player (X)</div>
+                        <div class="score-value" id="player-score">0</div>
+                        <div class="score-badge">You</div>
+                    </div>
+                    <div class="score-vs">VS</div>
+                    <div class="score-player">
+                        <div class="score-label">AI (O)</div>
+                        <div class="score-value" id="ai-score">0</div>
+                        <div class="score-badge">AI</div>
+                    </div>
+                </div>
+                
+                <div class="game-board-container">
+                    <div class="tictac-board" id="tictac-board">
+                        <!-- Cells will be created by JS -->
+                    </div>
+                    <div class="board-glow"></div>
+                </div>
+                
+                <div class="game-status" id="tictac-status">
+                    <i class="fas fa-user"></i> Your Turn (X)
+                </div>
+                
+                <div class="game-controls">
+                    <div class="difficulty-selector">
+                        <h4><i class="fas fa-robot"></i> AI Difficulty</h4>
+                        <div class="difficulty-buttons">
+                            <button class="diff-btn active" data-difficulty="easy">
+                                <i class="fas fa-smile"></i> Easy
+                            </button>
+                            <button class="diff-btn" data-difficulty="medium">
+                                <i class="fas fa-meh"></i> Medium
+                            </button>
+                            <button class="diff-btn" data-difficulty="hard">
+                                <i class="fas fa-angry"></i> Hard
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="action-buttons">
+                        <button id="restart-tictac" class="btn btn-action btn-neon">
+                            <i class="fas fa-redo"></i> Restart
+                        </button>
+                        <button id="hint-tictac" class="btn btn-action btn-neon">
+                            <i class="fas fa-lightbulb"></i> Hint
+                        </button>
+                        <button id="undo-tictac" class="btn btn-action btn-neon">
+                            <i class="fas fa-undo"></i> Undo
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tebak Gambar Container -->
+        <div id="tebakgambar-container" class="game-container">
+            <div class="game-header">
+                <div class="game-title">
+                    <i class="fas fa-images game-title-icon"></i>
+                    <h2>Tebak Gambar</h2>
+                </div>
+                <button class="btn btn-back">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="game-content">
+                <div class="game-progress neon-border">
+                    <div class="progress-info">
+                        <div class="progress-item">
+                            <i class="fas fa-flag"></i>
+                            <span>Level: <span id="current-level">1</span>/15</span>
+                        </div>
+                        <div class="progress-item">
+                            <i class="fas fa-star"></i>
+                            <span>Score: <span id="game-score">0</span></span>
+                        </div>
+                        <div class="progress-item">
+                            <i class="fas fa-fire"></i>
+                            <span>Streak: <span id="streak">0</span>x</span>
+                        </div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="level-progress"></div>
+                    </div>
+                </div>
+                
+                <div class="emoji-display-container">
+                    <div class="emoji-display" id="emoji-display">🎮</div>
+                    <div class="emoji-glow"></div>
+                </div>
+                
+                <h3 class="question" id="question">What is this?</h3>
+                
+                <div class="options-grid" id="options-grid">
+                    <!-- Options will be created by JS -->
+                </div>
+                
+                <div class="game-feedback" id="feedback">
+                    <i class="fas fa-mouse-pointer"></i> Select the correct answer!
+                </div>
+                
+                <div class="game-controls">
+                    <button id="hint-btn" class="btn btn-action btn-neon">
+                        <i class="fas fa-lightbulb"></i> Hint (50/50)
+                        <span class="hint-count">3</span>
+                    </button>
+                    <button id="skip-btn" class="btn btn-action btn-neon">
+                        <i class="fas fa-forward"></i> Skip
+                        <span class="skip-count">2</span>
+                    </button>
+                    <button id="next-btn" class="btn btn-action btn-neon" style="display: none;">
+                        <i class="fas fa-arrow-right"></i> Next Level
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Air Force Container -->
+        <div id="airforce-container" class="game-container">
+            <div class="game-header">
+                <div class="game-title">
+                    <i class="fas fa-fighter-jet game-title-icon"></i>
+                    <h2>Air Force</h2>
+                </div>
+                <button class="btn btn-back">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="game-content">
+                <div class="canvas-wrapper">
+                    <canvas id="game-canvas"></canvas>
+                    <div id="start-overlay" class="overlay">
+                        <div class="overlay-content">
+                            <div class="overlay-icon">
+                                <i class="fas fa-fighter-jet"></i>
+                            </div>
+                            <h3>Air Force</h3>
+                            <p>Destroy enemy ships and survive as long as possible!</p>
+                            <div class="overlay-stats">
+                                <div class="overlay-stat">
+                                    <i class="fas fa-trophy"></i>
+                                    <span>High Score: <span id="overlay-highscore">0</span></span>
+                                </div>
+                            </div>
+                            <button id="start-game" class="btn btn-start btn-neon">
+                                <i class="fas fa-play"></i> START MISSION
+                                <div class="btn-glow"></div>
+                            </button>
+                            <div class="overlay-tip">
+                                <i class="fas fa-info-circle"></i>
+                                Touch/click to move, tap screen to shoot
+                            </div>
+                        </div>
+                    </div>
+                    <div class="touch-controls">
+                        <div class="touch-area" id="move-area"></div>
+                        <div class="shoot-button" id="shoot-touch">
+                            <i class="fas fa-crosshairs"></i>
+                            <span>FIRE</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-crosshairs"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-label">Score</div>
+                            <div class="stat-value" id="score-display">0</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-label">Health</div>
+                            <div class="stat-value" id="health-display">100%</div>
+                            <div class="health-bar">
+                                <div class="health-fill" id="health-bar"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-label">High Score</div>
+                            <div class="stat-value" id="highscore-display">0</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-label">Ammo</div>
+                            <div class="stat-value" id="ammo-display">∞</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="instructions">
+                    <h4><i class="fas fa-info-circle"></i> Controls</h4>
+                    <div class="control-items">
+                        <div class="control-item">
+                            <i class="fas fa-desktop"></i>
+                            <span>Desktop: Arrow keys to move, SPACE to shoot</span>
+                        </div>
+                        <div class="control-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Mobile: Touch to move, tap FIRE button or screen to shoot</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-controls">
+                    <button id="restart-airforce" class="btn btn-action btn-neon">
+                        <i class="fas fa-redo"></i> Restart Mission
+                    </button>
+                    <button id="pause-airforce" class="btn btn-action btn-neon">
+                        <i class="fas fa-pause"></i> Pause
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Math Challenge Container -->
+        <div id="math-container" class="game-container">
+            <div class="game-header">
+                <div class="game-title">
+                    <i class="fas fa-calculator game-title-icon"></i>
+                    <h2>Math Challenge</h2>
+                </div>
+                <button class="btn btn-back">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="game-content">
+                <div class="math-problem neon-border">
+                    <div class="numbers">
+                        <span class="number" id="num1">8</span>
+                        <span class="operator" id="operator">+</span>
+                        <span class="number" id="num2">5</span>
+                        <span class="equals">=</span>
+                        <span class="result">?</span>
+                    </div>
+                    <div class="timer-container">
+                        <div class="timer-label">
+                            <i class="fas fa-clock"></i> Time Left
+                        </div>
+                        <div class="timer-bar">
+                            <div class="timer-fill" id="timer-bar"></div>
+                        </div>
+                        <div class="timer-value" id="timer-value">60s</div>
+                    </div>
+                </div>
+                
+                <div class="options-grid" id="math-options">
+                    <!-- Options will be created by JS -->
+                </div>
+                
+                <div class="game-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-label">Score</div>
+                            <div class="stat-value" id="math-score">0</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-label">Correct</div>
+                            <div class="stat-value" id="math-correct">0</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-times-circle"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-label">Wrong</div>
+                            <div class="stat-value" id="math-wrong">0</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-label">Combo</div>
+                            <div class="stat-value" id="math-combo">0</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-controls">
+                    <button id="start-math" class="btn btn-start btn-neon">
+                        <i class="fas fa-play"></i> Start Challenge
+                    </button>
+                    <button id="restart-math" class="btn btn-action btn-neon">
+                        <i class="fas fa-redo"></i> Restart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-gamepad"></i>
+                    <span>Hox Games</span>
+                </div>
+                <p class="footer-tagline">"Game buatan sendiri dengan ❤️"</p>
+                <div class="footer-info">
+                    <span><i class="fas fa-code"></i> Made by Hox</span>
+                    <span><i class="fas fa-calendar"></i> 2024</span>
+                    <span><i class="fas fa-heart"></i> Always Updated</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="games.js"></script>
+</body>
+</html>
